@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="ZielIxe Technologies turns business goals into thoughtful web applications and digital solutions.">
+  <title>ZielIxe Technologies — Turning Goals Into Technology</title>
+  <link rel="icon" type="image/webp" href="/zielixe-logo.svg">
+  <link rel="apple-touch-icon" href="/zielixe-logo.svg">
+  <meta property="og:title" content="ZielIxe Technologies — Turning Goals Into Technology">
+  <meta property="og:description" content="IT consulting, web applications and digital solutions built around your business goals.">
+  <meta property="og:image" content="https://zielixe-technologies.pages.dev/zielixe-logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#ffffff;--panel:#f7fafb;--ink:#102f46;--muted:#5a7281;--line:#dce6ea;--lime:#0e8588;--max:1120px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 "DM Sans",sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+    header{height:78px;position:sticky;top:0;z-index:20;background:#ffffffed;backdrop-filter:blur(16px);border-bottom:1px solid #102f4612}
+    .navrow{height:100%;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:0;line-height:1}.brand img{display:block;width:190px;height:auto;max-height:54px;object-fit:contain;background:transparent;border-radius:0}.brand small{display:none}.nav{display:flex;align-items:center;gap:27px;font-size:13px;color:#4d6878}.nav a:hover{color:var(--lime)}.nav .contact{border:1px solid #b9cbd2;border-radius:7px;padding:9px 14px;color:#102f46}
+    .hero{min-height:680px;padding:125px 0 65px;position:relative;display:flex;flex-direction:column;justify-content:center;overflow:hidden}.hero:before{content:"";position:absolute;width:580px;height:580px;right:-220px;top:30px;border-radius:50%;background:radial-gradient(circle,#0e858816,transparent 68%);pointer-events:none}.eyebrow{color:var(--lime);font-size:10px;font-weight:700;letter-spacing:3px;text-transform:uppercase}.hero h1{font:600 clamp(48px,7vw,82px)/1.06 Manrope;letter-spacing:-4px;margin:22px 0;max-width:850px}.hero h1 span{color:var(--lime)}.hero p{font-size:17px;color:var(--muted);max-width:610px;margin:0 0 30px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;padding:13px 18px;border-radius:7px;font-size:13px;font-weight:700;transition:.25s}.primary{background:var(--lime);color:#ffffff}.primary:hover{transform:translateY(-2px);background:#0a7075}.secondary{border:1px solid #b9cbd2}.hero-foot{margin-top:95px;padding-top:20px;border-top:1px solid var(--line);display:flex;justify-content:space-between;color:#6b818e;font-size:10px;letter-spacing:2px;text-transform:uppercase}
+    section{padding:90px 0;border-top:1px solid #102f460b}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:35px;margin-bottom:35px}h2{font:600 clamp(32px,4vw,47px)/1.12 Manrope;letter-spacing:-2px;margin:12px 0 0}.intro{max-width:430px;color:var(--muted);font-size:14px;margin:0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:26px;min-height:220px;transition:transform .3s,border-color .3s}.card:hover{transform:translateY(-5px);border-color:#0e8588}.card b{color:var(--lime);font:600 11px Manrope;letter-spacing:1px}.card h3{font:600 20px Manrope;margin:28px 0 9px}.card p{font-size:13px;color:var(--muted);margin:0}
+    .approach{display:grid;grid-template-columns:1fr 1fr;gap:65px}.approach p{color:var(--muted);max-width:500px}.steps{border-top:1px solid var(--line)}.step{padding:18px 0;border-bottom:1px solid var(--line);display:flex;gap:20px}.step b{color:var(--lime);font:600 12px Manrope}.step span{font-size:14px}
+    .showcase{border:1px solid #d5e3e7;border-radius:16px;padding:35px;background:linear-gradient(135deg,#e8f2f3,#f7fafb 58%,#ffffff);overflow:hidden}.showcase p{max-width:570px;color:#5a7281;font-size:14px}.dash{margin-top:25px;border:1px solid #102f461c;border-radius:10px;background:#ffffff;padding:17px}.dashhead{display:flex;justify-content:space-between;color:#5a7281;font-size:11px}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}.metric{padding:13px;background:#102f460b;border:1px solid #102f4612;border-radius:7px}.metric strong{display:block;font:600 20px Manrope}.metric small{color:#728995;font-size:10px}.bars{height:80px;margin-top:14px;display:flex;align-items:end;gap:8px;border-bottom:1px solid #0e858865}.bars i{display:block;flex:1;background:linear-gradient(#0e8588,#0a7075);border-radius:3px 3px 0 0;animation:barRise 1.3s ease both;transform-origin:bottom}.bars i:nth-child(1){height:28%}.bars i:nth-child(2){height:48%}.bars i:nth-child(3){height:40%}.bars i:nth-child(4){height:67%}.bars i:nth-child(5){height:55%}.bars i:nth-child(6){height:88%}
+    .cta{background:var(--lime);color:#ffffff;border-radius:15px;padding:45px;display:flex;justify-content:space-between;align-items:center;gap:25px}.cta .eyebrow{color:#073e4b}.cta h2{max-width:650px}.cta a{background:#102f46;color:white;padding:13px 18px;border-radius:7px;font-size:13px;font-weight:700;white-space:nowrap}
+    footer{padding:30px 0;color:#6b818e;font-size:11px}.footrow{display:flex;justify-content:space-between;gap:15px}.footbrand{color:#102f46;font:700 12px Manrope;letter-spacing:1px}
+    /* Scroll reveals */
+    .reveal{opacity:0;transform:translateY(34px);filter:blur(4px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.75,.25,1),filter .8s ease}.reveal.visible{opacity:1;transform:none;filter:none}.stagger>*{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .7s ease}.stagger.visible>*{opacity:1;transform:none}.stagger.visible>*:nth-child(2){transition-delay:.12s}.stagger.visible>*:nth-child(3){transition-delay:.24s}
+    /* Animated reveal of the current supplied ZIELIXE wordmark */
+    .zx-loader{position:fixed;inset:0;z-index:99999;display:grid;place-items:center;overflow:hidden;background:#ffffff;isolation:isolate;transition:opacity .7s ease,visibility .7s ease}
+    .zx-loader.is-done{opacity:0;visibility:hidden;pointer-events:none}
+    .zx-loader__halo{position:absolute;width:min(80vw,850px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(14,133,136,.10),transparent 68%);filter:blur(24px);animation:zxHalo 3.8s ease-out both}
+    .zx-loader__art{position:relative;width:min(78vw,780px);padding:18px;animation:zxArtIn .7s cubic-bezier(.2,.75,.25,1) both}
+    .zx-logo-reveal{position:relative;overflow:hidden;background:#fff}
+    .zx-logo-reveal img{display:block;width:100%;height:auto;clip-path:inset(0 100% 0 0);animation:zxLogoWipe 1.65s cubic-bezier(.72,0,.22,1) .18s forwards}
+    .zx-logo-reveal:after{content:"";position:absolute;inset:0;pointer-events:none;transform:translateX(-125%);background:linear-gradient(105deg,transparent 32%,rgba(255,255,255,.76) 49%,transparent 65%);mix-blend-mode:screen;animation:zxSheen 1.05s ease 1.58s both}
+    .zx-tech{margin-top:7px;text-align:center;color:#496777;font:600 12px "DM Sans",Arial,sans-serif;letter-spacing:5px;opacity:0;transform:translateY(9px);animation:zxTechIn .65s ease 1.55s forwards}
+    .zx-loader__progress{position:absolute;left:50%;bottom:max(35px,env(safe-area-inset-bottom));width:110px;height:2px;overflow:hidden;background:#102f4622;transform:translateX(-50%)}
+    .zx-loader__progress span{display:block;width:100%;height:100%;background:#0e8588;transform:scaleX(0);transform-origin:left;animation:zxProgress 3.55s ease-in-out both}
+    @keyframes zxArtIn{from{opacity:0;transform:translateY(18px) scale(.985);filter:blur(3px)}to{opacity:1;transform:none;filter:none}}
+    @keyframes zxLogoWipe{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+    @keyframes zxSheen{0%{transform:translateX(-125%)}100%{transform:translateX(125%)}}
+    @keyframes zxTechIn{to{opacity:1;transform:translateY(0)}}
+    @keyframes zxProgress{to{transform:scaleX(1)}}
+    @keyframes zxHalo{0%{opacity:0;transform:scale(.7)}50%{opacity:1;transform:scale(1.08)}100%{opacity:.5;transform:scale(1)}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal,.stagger>*{opacity:1!important;transform:none!important;filter:none!important;transition:none!important}.zx-loader,.zx-loader *{animation-duration:.01ms!important;transition-duration:.01ms!important;animation-delay:0ms!important}.zx-logo-reveal img{clip-path:none!important}.zx-tech{opacity:1!important;transform:none!important}}
+    @media(max-width:760px){
+      .wrap{width:min(var(--max),calc(100% - 34px))}
+      header{height:70px}.brand img{width:158px;max-height:46px}
+      .nav{gap:14px;font-size:12px}.nav .contact{padding:8px 10px}
+      .hero{min-height:auto;padding:105px 0 44px}.hero h1{letter-spacing:-2.5px}
+      .hero-foot{margin-top:65px;gap:12px;flex-wrap:wrap}
+      section{padding:68px 0}.sectionhead{display:block}.intro{margin-top:18px}
+      .cards{grid-template-columns:1fr}.card{min-height:0}
+      .approach{grid-template-columns:1fr;gap:26px}
+      .showcase{padding:25px 20px}.metrics{grid-template-columns:1fr 1fr 1fr}
+      .metric{padding:10px}.metric strong{font-size:17px}
+      .cta{padding:30px 24px;display:block}.cta a{display:inline-flex;margin-top:22px}
+      .footrow{flex-direction:column;gap:8px}
+      .zx-loader__art{width:min(92vw,680px)}
+    }
+    @media(max-width:440px){
+      .nav{gap:10px}.nav a:first-child{display:none}
+      .hero h1{font-size:clamp(43px,13vw,58px)}
+      .hero-foot{font-size:9px;letter-spacing:1.3px}
+      .metrics{gap:6px}.metric small{font-size:9px}
+    }
+  </style>
+</head>
+<body>
+  <!-- Animated reveal uses the supplied ZielIxe wordmark, keeping its proportions and colors intact. -->
+  <div class="zx-loader" id="zxLoader" aria-label="ZielIxe Technologies">
+    <div class="zx-loader__halo"></div>
+    <div class="zx-loader__art">
+      <div class="zx-logo-reveal"><img src="/zielixe-logo.svg" alt="ZielIxe"></div>
+      <div class="zx-tech">TECHNOLOGIES</div>
+    </div>
+    <div class="zx-loader__progress"><span></span></div>
+  </div>
+
+  <header><div class="wrap navrow">
+    <a class="brand" href="#home" aria-label="ZielIxe Technologies home"><img src="/zielixe-logo.svg" alt="ZielIxe"></a>
+    <nav class="nav"><a href="#services">What we do</a><a href="#approach">Our approach</a><a class="contact" href="#contact">Let's talk ↗</a></nav>
+  </div></header>
+
+  <main id="home">
+    <section class="hero wrap">
+      <div class="eyebrow">Technology · Consulting · Engineering</div>
+      <h1>Turning goals into<br><span>technology.</span></h1>
+      <p>We design and build practical digital solutions that help businesses move forward — from focused web applications to platforms built to scale.</p>
+      <div class="actions"><a class="btn primary" href="#contact">Start a conversation ↗</a><a class="btn secondary" href="#services">Explore our services ↓</a></div>
+      <div class="hero-foot"><span>Thoughtful by design</span><span>Built for what's next</span><span>Web-first solutions</span></div>
+    </section>
+
+    <section id="services"><div class="wrap">
+      <div class="sectionhead reveal"><div><div class="eyebrow">What we do</div><h2>Ideas, meet execution.</h2></div><p class="intro">A technology partner for turning business needs into reliable, intuitive digital experiences.</p></div>
+      <div class="cards stagger">
+        <article class="card"><b>01 / CONSULT</b><h3>IT consulting</h3><p>Clarifying requirements, shaping solution architecture and finding the right technology path for your business.</p></article>
+        <article class="card"><b>02 / BUILD</b><h3>Web applications</h3><p>Modern, responsive web experiences and custom applications designed around real workflows and users.</p></article>
+        <article class="card"><b>03 / SOLVE</b><h3>Digital solutions</h3><p>Purpose-built platforms, process automation and connected systems for small teams and larger operations.</p></article>
+      </div>
+    </div></section>
+
+    <section id="approach"><div class="wrap approach">
+      <div class="reveal"><div class="eyebrow">Our approach</div><h2>Start simple.<br>Build with purpose.</h2><p>Every good solution begins with understanding the problem. We work from the business goal backwards, keeping the experience clear, the technology dependable and the foundation ready to grow.</p></div>
+      <div class="steps stagger"><div class="step"><b>01</b><span>Understand your goals and challenges</span></div><div class="step"><b>02</b><span>Plan a practical, scalable solution</span></div><div class="step"><b>03</b><span>Design, develop and deliver</span></div><div class="step"><b>04</b><span>Improve as your needs evolve</span></div></div>
+    </div></section>
+
+    <section><div class="wrap"><div class="showcase reveal">
+      <div class="eyebrow">From idea to impact</div><h2>Technology that works<br>the way your business does.</h2>
+      <p>We bring the pieces together — clear workflows, useful interfaces and dependable foundations — so your teams can focus on moving forward.</p>
+      <div class="dash"><div class="dashhead"><span>Business workspace · Concept preview</span><span>DESIGNED TO SCALE ↗</span></div><div class="metrics"><div class="metric"><strong>01</strong><small>Clear direction</small></div><div class="metric"><strong>02</strong><small>Connected systems</small></div><div class="metric"><strong>03</strong><small>Room to grow</small></div></div><div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+    </div></div></section>
+
+    <section id="contact"><div class="wrap"><div class="cta reveal"><div><div class="eyebrow">Have an idea in mind?</div><h2>Let's turn your next goal into something real.</h2></div><a href="mailto:hello@zielixe.com?subject=Let's%20build%20something">Get in touch ↗</a></div></div></section>
+  </main>
+  <footer><div class="wrap footrow"><span class="footbrand">ZIELIXE TECHNOLOGIES</span><span>Turning Goals Into Technology.</span><span>© <span id="year"></span> ZielIxe Technologies</span></div></footer>
+
+  <script>
+    (() => {
+      const loader = document.getElementById("zxLoader");
+      if (!loader) return;
+      const finish = () => {
+        loader.classList.add("is-done");
+        window.setTimeout(() => loader.remove(), 750);
+      };
+      // Intentionally plays on every page load and refresh.
+      window.setTimeout(finish, 3900);
+      window.setTimeout(finish, 5500);
+
+      // Restore the scroll-reveal observer so section content becomes visible.
+      const revealItems = document.querySelectorAll(".reveal,.stagger");
+      if (!("IntersectionObserver" in window) ||
+          window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        revealItems.forEach(el => el.classList.add("visible"));
+      } else {
+        const observer = new IntersectionObserver(entries => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("visible");
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08, rootMargin: "0px 0px -4% 0px" });
+        revealItems.forEach(el => observer.observe(el));
+      }
+    })();
+  </script>
+</body>
+</html>
